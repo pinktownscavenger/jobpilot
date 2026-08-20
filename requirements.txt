@@ -1,5 +1,11 @@
 python-jobspy
 pandas
+numpy==1.26.3
+scipy<1.17
 pypdf
 openai
 python-dotenv
+gspread
+google-auth
+google-auth-oauthlib
+ats-resume-scorer

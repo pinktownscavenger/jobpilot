@@ -29,7 +29,7 @@ dates = "Month YYYY -- Month YYYY"
 "Programming & Data Tools" = ["Python", "SQL", "Pandas", "Scikit-learn"]
 "Data Visualization & Reporting" = ["Matplotlib", "Seaborn", "Tableau", "Power BI"]
 "Databases & Cloud" = ["PostgreSQL", "MongoDB", "AWS", "Azure"]
-"APIs and Deployment" = ["Git", "GitHub", "Flask", "FastAPI", "REST APIs"]
+"APIs and Deployment" = ["Git", "GitHub", "Flask", "Docker", "REST APIs"]
 
 [resume.latex]
 font_name = "Latin Modern Roman"
@@ -52,6 +52,21 @@ results_wanted = 25
 remote = true
 include_google = false
 top_n_jobs = 15
+
+[tracking]
+backend = "csv"
+
+[tracking.google_sheets]
+spreadsheet_id = "your-spreadsheet-id"
+worksheet_name = "Jobs"
+credentials_path = "config/google-service-account.json"
+
+[email_sources.handshake]
+enabled = false
+credentials_path = "config/gmail-oauth-client.json"
+token_path = "config/gmail-token.json"
+query = "newer_than:1d from:(handshake@notifications.joinhandshake.com)"
+public_url_template = "https://your-school.joinhandshake.com/public/jobs/{job_id}"
 
 [fit]
 minimum_score = 30
@@ -110,4 +125,3 @@ student_friendly_keywords = [
   "junior",
   "entry level",
 ]
-

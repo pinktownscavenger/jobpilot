@@ -1,2 +1,1 @@
-"job_title","company","location","salary","job_type","job_link","application_status","resume_status"
-
+"job_title","company","location","salary","job_type","job_link","applied","resume_drafted","resume_reviewed","follow_up","rejected","application_status","resume_status"
