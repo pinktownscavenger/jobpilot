@@ -1,9 +1,15 @@
 .DS_Store
 .env
+config/google-service-account*.json
+config/client_secret*.json
+config/gmail-oauth-client*.json
+config/gmail-token*.json
 .venv/
 venv/
 __pycache__/
-*.py[cod]
+*.pyc
+*.pyo
+*.pyd
 
 # Local job and resume artifacts
 data/job_details.json
@@ -14,4 +20,3 @@ resumes/source/*
 
 # Runtime logs
 logs/
-
